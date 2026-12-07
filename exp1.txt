@@ -1,0 +1,2 @@
+Experiment No. 1
+Aim: To install Ubuntu Linux and perform basic configuration and customisation of the operating system.

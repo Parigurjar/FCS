@@ -1,0 +1,22 @@
+1. Cloud Computing Overview
+Cloud computing delivers on-demand computing services—including servers, storage, databases, networking, and software—over the internet.
+Examples: Google Drive, Microsoft OneDrive, Dropbox.
+
+2. Cloud Service Models
+- IaaS (Infrastructure as a Service):
+  Provides virtualized computing resources such as servers, storage, and networking over the internet.
+  Examples: AWS EC2, Microsoft Azure, Google Cloud Compute Engine.
+
+- PaaS (Platform as a Service):
+  Provides a managed platform to develop, test, and deploy applications without managing underlying hardware.
+  Examples: Google App Engine, Heroku, Render.
+
+- SaaS (Software as a Service):
+  Provides ready-to-use software applications accessible directly via a web browser.
+  Examples: Gmail, Google Docs, Microsoft 365.
+
+3. Cloud Deployment Models
+- Public Cloud    : Cloud services shared among multiple users over the public internet (e.g., AWS, Google Cloud).
+- Private Cloud   : Cloud infrastructure dedicated exclusively to a single organization (e.g., on-premises enterprise private cloud).
+- Hybrid Cloud    : Combines both private and public cloud environments (e.g., organization using private servers alongside AWS).
+- Community Cloud : Shared cloud infrastructure used by organizations with common requirements (e.g., government department clouds).

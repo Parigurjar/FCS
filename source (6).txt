@@ -1,0 +1,23 @@
+Overview:
+Git is a distributed version-control system. A repository stores project files along with their complete change history. The basic Git workflow consists of the working directory, staging area, and commit history.
+
+Procedure:
+1. Verify Git installation using git --version (if not installed, run sudo apt install git).
+2. Configure your Git username and email using git config --global.
+3. Create a project directory, enter it, and initialise a Git repository with git init.
+4. Create a README.md file using echo or a text editor.
+5. Check repository status using git status.
+6. Stage the file using git add README.md and commit it using git commit -m "First commit".
+7. View the commit history using git log --oneline.
+
+Commands:
+  git --version
+  git config --global user.name "Your Name"
+  git config --global user.email "you@example.com"
+  mkdir git_lab && cd git_lab
+  git init
+  echo "My first Git practical" > README.md
+  git status
+  git add README.md
+  git commit -m "First commit"
+  git log --oneline

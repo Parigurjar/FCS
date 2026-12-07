@@ -1,0 +1,21 @@
+Procedure:
+1. Sign in to GitHub and create a new repository named FCS-Practicals (without initializing with a README, license, or .gitignore if your local folder already has files).
+2. Open Terminal, create and enter the local directory: mkdir FCS-Practicals && cd FCS-Practicals, then run git init.
+3. Create README.md, stage it using git add README.md, and commit it with git commit -m "Add practical README".
+4. Copy the HTTPS URL of your GitHub repository.
+5. Link the local repository to GitHub using git remote add origin <REPOSITORY_URL>.
+6. Rename the default branch to main using git branch -M main.
+7. Push the commit to GitHub using git push -u origin main and complete authentication if prompted.
+8. Refresh the GitHub repository page to confirm that README.md is uploaded.
+
+Commands:
+  mkdir FCS-Practicals && cd FCS-Practicals
+  git init
+  echo "FCS Practical Files" > README.md
+  git add README.md
+  git commit -m "Add practical README"
+  git remote add origin PASTE_REPOSITORY_URL
+  git branch -M main
+  git push -u origin main
+  git remote -v
+  git status

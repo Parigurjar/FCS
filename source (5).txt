@@ -1,0 +1,58 @@
+1. free Command
+   Function: Displays used, free, and available RAM and swap memory.
+   Commands:
+     free
+     free -h  (Human-readable format)
+     free -m  (Memory in megabytes)
+
+2. vmstat Command (Virtual Memory Statistics)
+   Function: Displays virtual memory, process, CPU, and system performance statistics.
+   Commands:
+     vmstat
+     vmstat -s    (Summary statistics)
+     vmstat 2 5   (Report every 2 seconds, 5 times)
+
+3. Dynamic Memory Allocation using malloc() (malloc_demo.c):
+------------------------------------------------------------
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int *ptr;
+    ptr = (int *)malloc(5 * sizeof(int));
+    if (ptr == NULL) {
+        printf("Memory not allocated\n");
+        return 1;
+    }
+    for (int i = 0; i < 5; i++)
+        ptr[i] = i + 1;
+
+    printf("Allocated memory values:\n");
+    for (int i = 0; i < 5; i++)
+        printf("%d ", ptr[i]);
+    printf("\n");
+
+    free(ptr);
+    return 0;
+}
+------------------------------------------------------------
+
+4. Adjusting Program Break using sbrk() (sbrk_demo.c):
+------------------------------------------------------------
+#include <stdio.h>
+#include <unistd.h>
+
+int main() {
+    void *p1, *p2;
+    p1 = sbrk(0);
+    printf("Initial program break: %p\n", p1);
+    sbrk(100);
+    p2 = sbrk(0);
+    printf("New program break: %p\n", p2);
+    return 0;
+}
+------------------------------------------------------------
+
+5. Compilation and Execution Commands:
+  gcc malloc_demo.c -o malloc_demo && ./malloc_demo
+  gcc sbrk_demo.c -o sbrk_demo && ./sbrk_demo

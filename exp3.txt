@@ -1,0 +1,2 @@
+Experiment No. 3
+Aim: To execute directory-oriented commands – cd, pwd, mkdir, and rmdir – and their options.

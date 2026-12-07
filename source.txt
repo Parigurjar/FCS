@@ -1,0 +1,18 @@
+GCC converts C source code into an executable program. A Makefile stores build instructions so that compilation can be repeated with a single command. Linux records access, modification, and metadata-change timestamps for files.
+
+1. Installation and Verification of GCC on Linux
+By default, GCC is available on most Linux distributions. Follow these steps to verify or install it:
+  1) Open Terminal using Ctrl + Alt + T.
+  2) Check whether GCC is installed using:
+       gcc --version
+  3) If GCC is not available, run:
+       sudo apt update && sudo apt install build-essential
+  4) Verify the installation by executing:
+       gcc --version
+
+2. Basic System Information Commands
+  whoami          - Displays the username of the currently logged-in user.
+  hostname        - Displays the system's host (computer) name.
+  uname -a        - Displays complete kernel and system architecture information.
+  date            - Displays the current system date and time.
+  lsb_release -a  - Displays the installed Ubuntu distribution and release version.

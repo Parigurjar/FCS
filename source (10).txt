@@ -1,0 +1,22 @@
+1. Creating a Cloud Virtual Machine
+  1) Open the AWS or Google Cloud Console and sign in to your account.
+  2) Select Create Virtual Machine (e.g., EC2 Instance or Compute Engine VM).
+  3) Choose Ubuntu Linux as the operating system image and select a suitable machine type.
+  4) Configure SSH access/key pair and start the virtual machine.
+
+2. Connect to Virtual Machine via SSH
+  ssh username@IP_address
+
+3. Check System Information
+  hostname
+  uname -a
+  pwd
+
+4. Perform Basic Linux Operations
+  mkdir CloudFolder
+  cd CloudFolder
+  touch file.txt
+  ls
+
+5. Check Memory Usage
+  free -h

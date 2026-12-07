@@ -1,0 +1,44 @@
+Overview:
+fork() creates a child process; it returns 0 to the child process and the child's PID to the parent process.
+exec() replaces the current process image with a new program.
+wait() suspends the parent process until its child process finishes execution.
+
+Procedure:
+1. Create and enter a working directory: mkdir process_lab && cd process_lab
+2. Create a C source file using nano process.c and enter the program below.
+3. Save the file and compile it using: gcc process.c -o process
+4. Run the compiled program using: ./process
+5. Observe the parent PID, child PID, and the output produced by the child after execlp().
+
+C Program (process.c):
+------------------------------------------------------------
+#include <stdio.h>
+#include <unistd.h>
+#include <sys/wait.h>
+
+int main(void) {
+    pid_t pid = fork();
+    if (pid < 0) {
+        perror("fork");
+        return 1;
+    }
+    if (pid == 0) {
+        printf("Child process: PID = %d\n", getpid());
+        execlp("echo", "echo", "Child executed a new program", (char *)NULL);
+        perror("exec");
+        return 1;
+    }
+    printf("Parent process: PID = %d\n", getpid());
+    wait(NULL);
+    printf("Parent: child process finished\n");
+    return 0;
+}
+------------------------------------------------------------
+
+Terminal Commands:
+  mkdir process_lab
+  cd process_lab
+  nano process.c
+  gcc process.c -o process
+  ./process
+  ps -f

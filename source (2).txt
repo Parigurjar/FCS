@@ -1,0 +1,34 @@
+1. pwd (Print Working Directory)
+   Function: Displays the full path of the current working directory.
+   Command:
+     pwd
+
+2. mkdir (Make Directory)
+   Function: Creates one or more new directories in the current location.
+   Commands:
+     mkdir College
+     mkdir -p College/Linux/Practical
+     mkdir -v NewFolder
+   Options:
+     -p : Creates parent directories if they do not exist.
+     -v : Displays a confirmation message for each created directory.
+
+3. cd (Change Directory)
+   Function: Changes the current working directory to another location.
+   Commands:
+     cd College
+     cd ..
+     cd /
+   Options:
+     cd .. : Moves to the parent directory.
+     cd /  : Moves to the root directory.
+
+4. rmdir (Remove Directory)
+   Function: Removes an empty directory.
+   Commands:
+     rmdir NewFolder
+     rmdir -v College/Linux/Practical
+     rmdir -p College/Linux
+   Options:
+     -v : Displays a message after removing a directory.
+     -p : Removes parent directories if they are empty.

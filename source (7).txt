@@ -1,0 +1,20 @@
+Overview of Command Categories:
+- File and directory management : mkdir, touch, cp -r, mv, rm -r, find, du -sh
+- Directory navigation          : pwd, cd, ls -l, find . -name "*.txt"
+- File viewing and searching    : cat -n, head, tail, wc, sort, uniq -c, grep -n
+- File permissions              : ls -l, chmod 600 file, chmod u+x file, stat
+- Getting help                  : command --help, help <builtin>, type <command>, man <command>
+
+Detailed Command Reference:
+1.  ls           : Displays files and directories (ls, ls -l, ls -a)
+2.  cd           : Changes the current working directory (cd Documents, cd .., cd ~)
+3.  mkdir        : Creates a new directory (mkdir MyFolder, mkdir -p MyFolder/Files)
+4.  touch        : Creates an empty file (touch file.txt)
+5.  cp           : Copies files or directories (cp file.txt copy.txt, cp -r MyFolder Backup)
+6.  mv           : Moves or renames files and directories (mv file.txt MyFolder/, mv copy.txt newfile.txt)
+7.  rm           : Deletes files or directories (rm newfile.txt, rm -r MyFolder)
+8.  cat          : Displays file contents (cat file.txt, cat -n file.txt)
+9.  head / tail  : Displays the first or last lines of a file (head file.txt, tail file.txt)
+10. more / less  : Displays file contents page by page (more file.txt, less file.txt)
+11. man / --help : Displays manual pages and command help (man ls, ls --help)
+12. clear        : Clears the terminal screen (clear)

@@ -1,0 +1,67 @@
+1. su (Switch User)
+   Function: Switches from the current user to another user.
+   Commands: su | su username | su -
+
+2. sudo (Superuser Do)
+   Function: Executes commands with administrative (root) privileges.
+   Commands: sudo apt update | sudo -l
+
+3. man (Manual)
+   Function: Displays the user manual page of a Linux command.
+   Commands: man ls | man pwd
+
+4. help
+   Function: Displays help information about built-in shell commands.
+   Commands: help | help cd
+
+5. history
+   Function: Displays previously executed terminal commands.
+   Commands: history | history 10
+
+6. who
+   Function: Displays information about currently logged-in users.
+   Command: who
+
+7. whoami
+   Function: Displays the username of the current user.
+   Command: whoami
+
+8. id
+   Function: Displays the user ID (UID), group ID (GID), and group details.
+   Commands: id | id -u (UID only) | id -g (GID only)
+
+9. uname (Unix Name)
+   Function: Displays operating system and kernel information.
+   Commands: uname | uname -a (All info) | uname -r (Kernel release) | uname -m (Architecture)
+
+10. uptime
+    Function: Displays how long the system has been running.
+    Commands: uptime | uptime -p (Pretty format)
+
+11. free
+    Function: Displays RAM and swap memory usage.
+    Commands: free | free -h (Human-readable) | free -m (In megabytes)
+
+12. tty
+    Function: Displays the terminal device name connected to standard input.
+    Command: tty
+
+13. cal (Calendar)
+    Function: Displays the calendar for a month or year.
+    Commands: cal | cal 2026 | cal 12 2026
+
+14. date
+    Function: Displays the current system date and time.
+    Commands: date | date +%d-%m-%Y | date +%T
+
+15. hostname
+    Function: Displays the system's hostname and IP address.
+    Commands: hostname | hostname -I
+
+16. reboot
+    Function: Restarts the Linux system (requires sudo; save work first).
+    Command: sudo reboot
+
+17. clear
+    Function: Clears the terminal screen.
+    Command: clear

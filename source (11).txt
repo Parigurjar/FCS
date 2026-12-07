@@ -1,0 +1,20 @@
+1. Virtualization Overview
+Virtualization allows multiple virtual computers (guest operating systems) to run simultaneously on a single physical host machine using a hypervisor.
+Examples: Oracle VirtualBox, VMware.
+
+2. Steps to Create a Virtual Machine in VirtualBox
+  1) Open Oracle VirtualBox and click on New.
+  2) Enter a name for the virtual machine and select Linux (Ubuntu) as the operating system.
+  3) Allocate RAM (memory) and virtual hard disk storage.
+  4) Attach the Ubuntu ISO installation image and start the virtual machine.
+
+3. Basic Commands Executed Inside the Virtual Machine
+  pwd       - Displays the current working directory inside the Ubuntu VM.
+  ls        - Lists files and directories in the current location.
+  hostname  - Displays the hostname of the virtual machine.
+  uname -a  - Displays kernel and operating system details of the VM.
+
+4. Virtual Machine Management Operations
+  - Start the virtual machine.
+  - Pause or resume the running virtual machine.
+  - Gracefully shut down or power off the virtual machine.

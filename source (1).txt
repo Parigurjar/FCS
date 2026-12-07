@@ -1,0 +1,28 @@
+Basic Linux Commands:
+
+1. ls -l ~
+   Displays detailed information (permissions, owner, size, date, and time) of all files and directories in the home directory.
+
+2. ls -l
+   Displays detailed information of all files and subdirectories in the current working directory.
+
+3. ls
+   Displays the names of all files and folders present in the current directory.
+
+4. whoami
+   Prints the username of the currently logged-in user.
+
+5. mkdir FolderName
+   Creates a new directory with the specified name.
+
+6. cd FolderName
+   Changes the current working directory to the specified folder.
+
+7. cd
+   Returns from the current directory back to the user's home directory.
+
+8. pwd
+   Displays the full path of the current working directory (e.g., /home/user/PracticalFolder).
+
+9. rmdir FolderName
+   Removes an empty directory from the file system.
